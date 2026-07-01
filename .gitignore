@@ -1,0 +1,23 @@
+# Virtual environment
+venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Neo4j local files (if any)
+neo4j/
+
+# Streamlit cache
+.streamlit/
+
+# FAISS index files
+*.index
+*.faiss

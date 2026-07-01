@@ -1,0 +1,12 @@
+langchain
+pypdf
+pdfplumber
+neo4j
+sentence-transformers
+faiss-cpu
+numpy
+scikit-learn
+torch
+streamlit
+python-dotenv
+ollama
